@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    background-color: rgb(210, 221, 231);
+    border: 2px solid black;
+    display: flex;
+    width: 270px;
+    margin: auto;
+    margin-top: 100px;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.screen{
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.buttons-grid{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 10px;
+}
+
+.column{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+button{
+    height: 50px;
+    width: 50px;
+}
+
